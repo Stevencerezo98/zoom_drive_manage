@@ -1,0 +1,6 @@
+{
+  "name": "Portal de Cultos & Transmisiones Zoom",
+  "description": "Sistema de gestión y transmisión protegida de cultos, prédicas y servicios eclesiásticos en vivo y grabados de Zoom con protección anti-descarga y marca de agua.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
